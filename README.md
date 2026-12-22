@@ -3,7 +3,7 @@
 - 🌱 I’m currently pursuing Python Full Stack Development at Fortune Cloud, working with Python, Django, Flask, MySQL, HTML, CSS, JavaScript, and Bootstrap.
 - 💞️ I’m looking to collaborate on Python, Django, or Flask full-stack web applications and open-source developer tools.
 - 📫 How to reach me:
-  - Email: azharpathan364@gmail.com<img width="1312" height="1199" alt="WhatsApp Image 2026-11-12 at 5 56 27 PM" src="https://github.com/user-attachments/assets/71c90532-cf49-40eb-992f-6e3e47b9a8c9" />
+  - Email: azharpathan364@gmail.com<img width="160" height="160" alt="WhatsApp Image 2026-11-12 at 5 56 27 PM" src="https://github.com/user-attachments/assets/71c90532-cf49-40eb-992f-6e3e47b9a8c9" />
 
   - LinkedIn: [Ajahar Pathan](https://www.linkedin.com/in/ajahar-pathan-035208207)
   - GitHub: [@Ajaharpathan](https://github.com/Ajaharpathan)
