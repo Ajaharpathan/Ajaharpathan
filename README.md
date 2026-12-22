@@ -1,27 +1,27 @@
-- 👋 Hi, I’m @Ajaharpathan
-- 👀 I’m interested in coding...
-- 🌱 I’m currently learning github...
-- 💞️ I’m looking to collaborate on project...
-- 📫 How to reach me .
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+- 👋 Hi, I’m Ajahar Babu Pathan (@Ajaharpathan) — a B.Sc. Computer Science graduate (Dr. BAMU, 7.9 CGPA) based in Pune, India.
+- 👀 I’m interested in Python Full Stack Web Development, backend architecture, and building scalable database-driven applications.
+- 🌱 I’m currently pursuing Python Full Stack Development at Fortune Cloud, working with Python, Django, Flask, MySQL, HTML, CSS, JavaScript, and Bootstrap.
+- 💞️ I’m looking to collaborate on Python, Django, or Flask full-stack web applications and open-source developer tools.
+- 📫 How to reach me:
+  - Email: azharpathan364@gmail.com
+  - LinkedIn: [Ajahar Pathan](https://www.linkedin.com/in/ajahar-pathan-035208207)
+  - GitHub: [@Ajaharpathan](https://github.com/Ajaharpathan)
+- 😄 Pronouns: He/Him
+- ⚡ Fun fact: When I'm not writing code, you'll probably find me out for a long drive or watching a local cricket match.
 
-<!---
-Ajaharpathan/Ajaharpathan is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
-# Project Title
+---
 
-A brief description of what this project does and who it's for.
+🛠️ Tech Stack
+- Languages: Python, C, C++, SQL, PL/SQL, JavaScript
+- Frameworks & Web: Django, Flask, HTML5, CSS3, Bootstrap
+- Databases & Tools: MySQL, TiDB Cloud, Git, GitHub, VS Code
 
-## Features
+---
 
-- Feature 1
-- Feature 2
-- Feature 3
+🚀 Featured Projects
 
-## Installation
+ 1. Pathan Construction Website
+A responsive business web application built with HTML, CSS, Bootstrap, Python (Flask), and MySQL/TiDB Cloud to showcase construction services and manage client inquiries.
 
-1. Clone the repository:
-   ```sh
-   git clone https://github.com/your-username/your-repo-name.git
+2. Student Information Management System
+A full-stack CRUD web application built with Django, Bootstrap, and SQL featuring user registration, login/logout authentication, and student record management (add, update, delete).
